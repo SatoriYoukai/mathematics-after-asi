@@ -1,20 +1,20 @@
 cff-version: 1.2.0
 message: "Please cite the preprint using the details below."
-title: "Position: We Should Test Whether AI Can Improve Its Successors Through Discovery"
+title: "Position: Frontier Labs Should Test Whether AI Can Improve Its Successors Through Mathematical Discovery"
 authors:
   - family-names: "Li"
     given-names: "Siyuan"
-version: "v1"
-date-released: "2026-12-26"
-url: "https://github.com/SatoriYoukai/mathematics-after-asi/tree/v1"
+version: "v2"
+date-released: "2026-12-27"
+url: "https://github.com/SatoriYoukai/mathematics-after-asi/tree/v2"
 preferred-citation:
   type: unpublished
-  title: "Position: We Should Test Whether AI Can Improve Its Successors Through Discovery"
+  title: "Position: Frontier Labs Should Test Whether AI Can Improve Its Successors Through Mathematical Discovery"
   authors:
     - family-names: "Li"
       given-names: "Siyuan"
   year: 2026
   month: 12
-  version: "v1"
-  notes: "Preprint, version 1."
-  url: "https://github.com/SatoriYoukai/mathematics-after-asi/tree/v1"
+  version: "v2"
+  notes: "Preprint, version 2."
+  url: "https://github.com/SatoriYoukai/mathematics-after-asi/tree/v2"

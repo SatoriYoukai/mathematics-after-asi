@@ -1,5 +1,13 @@
-# Position: We Should Test Whether AI Can Improve Its Successors Through Discovery
+# Position: Frontier Labs Should Test Whether AI Can Improve Its Successors Through Mathematical Discovery
 
-Siyuan Li · 26 December 2026 · [Preprint v1](https://github.com/SatoriYoukai/mathematics-after-asi/tree/v1) · [PDF](After-ASI-preprint.pdf)
+Siyuan Li · 27 December 2026 · [Preprint v2](https://github.com/SatoriYoukai/mathematics-after-asi/tree/v2) · [Read the paper (PDF)](After-ASI-preprint.pdf)
 
-What could we give a second generation of artificial superintelligence that we could not have given the first? Whatever the first generation found out. In this position paper I argue that AI laboratories should test whether training on one generation's discoveries helps the next solve harder problems across fields. Mathematics gives us a place to begin. Within a month of the release of an AI-assisted proof of the Riemann hypothesis, researchers reported that training on exercises drawn from the project improved three theorem provers. How much of the benefit came from the new mathematics? I propose comparing successors trained on new and older mathematics, giving both access to the same library and the same advances from other fields. A separate question is whether the successor's own discoveries make better training material for the generation after it. The answers would bear on how long the growth of knowledge could sustain the growth of intelligence.
+A generation of AI could improve its successors through mathematical discovery without ever doing research on AI.
+
+I argue that frontier labs should test whether training general-purpose AI on mathematics discovered by its predecessor helps it advance mathematics further and solve harder problems in other fields. A new theory may take decades to find an engineering application. We can test today whether training on that theory makes AI better at engineering.
+
+The long-term question is whether each new round of discoveries brings further gains. If it does, and those gains transfer widely, today’s training methods may suffice to reach artificial superintelligence and sustain further progress beyond it.
+
+This position paper proposes a research program. It reports no new model training experiments.
+
+[Citation](CITATION.cff) · [First version, 26 December 2026](https://github.com/SatoriYoukai/mathematics-after-asi/tree/v1)
